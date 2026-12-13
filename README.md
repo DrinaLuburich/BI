@@ -31,6 +31,7 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | 02 | Primer notebook | practicas/sesion-02-primer-notebook.ipynb
 | 03 | Listas, arrays | practicas/sesion_03_tipos_de_datos.ipynb |
 | 04 | Condicionales, bucles | practicas/sesion-04-condicionales-y-bucles.ipynb |
+| 05 | Funciones y ficheros | practicas/Sesión_05_·_Mi_primer_pipeline.ipynb |
 
 
 
