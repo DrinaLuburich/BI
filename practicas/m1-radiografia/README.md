@@ -3,13 +3,13 @@
 ##### Cristina | Razieh | Juan | Drina
 
 ### Secciones de la radiografía
-Las seis secciones de la radiografía y la opinión del grupo **PENDIENTE!!!**
-1. Problema
-2. Datos
-3. Tecnología
-4. Análisis
-5. Valor
-6. Riesgos
+Las seis secciones de la radiografía y la opinión del grupo 
+1. Problema: La EMT no consigue dar respuesta a las necesidades de los usuarios, no tiene una visión realista de la demanda de usuarios ni capacidad para reaccionar a cualquier incidencia o pico de demanda.
+2. Datos: Múltiples fuentes de datos: GPS, SAE, máquinas de ticketing, aplicaciones móviles, telefonía móvil, sensores, tornos, aforadores y otros. Multitud de formatos de entrada del dato y gran diversidad de los mismos requieren desarrollar múltiples tecnologías para captar y procesar el dato.
+3. Tecnología: Hortonworks, Cloudera, Apache Spark, Python, Scala, Ai4Transportation. 
+4. Análisis: El análisis descriptivo por sí solo no genera valor, lo importante es contar con predicciones que apoyen para tomar mejores decisiones.
+5. Valor: La implementación de un proyecto de Big Data resulta en mejora de costes y mejora en la eficiencia a rasgos generales.
+6. Riesgos: 
 
 ### Las 5 V
 | Descripción | Aplicación |
