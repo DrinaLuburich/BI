@@ -5,7 +5,7 @@
 - Análisis y valor.
 
 ¿Qué has aprendido sobre el Big Data que no sabías al empezar el módulo?
-- Cómo sacar una conclusión trabajando sobre el dato:
+- Cómo sacar una conclusión real trabajando sobre datos en abierto reales:
 > Con la información del proyecto podríamos explicar el proceso de la escalera de dato a grandes rasgos, pero queríamos trabajar con datos reales para poder recorrer cada una de las etapas para convertir el dato en valor:
 
 > Con los datos abiertos publicados por EMT probamos si se está respondiendo a la demanda en horas puntas. Para ello, hemos elegido la línea 34 (Cibeles–Las Águilas), que la más concurrida:
