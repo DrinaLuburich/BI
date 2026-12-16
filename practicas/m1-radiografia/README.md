@@ -9,7 +9,7 @@ Las seis secciones de la radiografía y la opinión del grupo
 3. Tecnología: Hortonworks, Cloudera, Apache Spark, Python, Scala, Ai4Transportation. 
 4. Análisis: El análisis descriptivo por sí solo no genera valor, lo importante es contar con predicciones que apoyen para tomar mejores decisiones.
 5. Valor: La implementación de un proyecto de Big Data resulta en mejora de costes y mejora en la eficiencia a rasgos generales.
-6. Riesgos: 
+6. Riesgos: Seudoanomizar o desintificar los datos no es suficiente para evitar la identificacion, ya que datos como la ubicacion y el trayecto son bastante faciles de identificar. Es necesario utilizar tecnicas de anonimizacion para evitar que se pueda re-identificar a los usuarios de la app. Si bien la EMT informa que anonimiza los datos, no informa con claridad que datos ni como lo hace. Medir el riesgo de re-identificacion es una practica recomendable para estos casos.
 
 ### Las 5 V
 | Descripción | Aplicación |
@@ -19,6 +19,9 @@ Las seis secciones de la radiografía y la opinión del grupo
 | Volumen |  Se realizan cientos de millones de viajes al año y existen cientos de miles de fuentes de datos, como aforadores, sensores, aplicaciones y datos de telefonía,  por lo que toda la información generada debe ser procesada |
 | Veracidad | Aunque las fuentes sean fiables de por sí, es necesario prevenir valorar eventos atípicos: desde usuarios que no validan su viaje hasta ferias, congresos, partidos, huelgas o averías pueden generar desviaciones del dato que también deben tenerse en cuenta  |
 | Valor | Una buena planificación del transporte simplifica y mejora la vida de millones de usuarios, una organización eficiente resulta en mayor excelencia operativa y destinar los recursos donde hacen falta reduce las emisiones de C02 | 
+
+### Presentación
+- https://canva.link/ugsdnv4lh2re3yw
 
 ### Bibliografía
 - https://virtualdesk.es/wp-content/uploads/2021/03/AI4Transport_Analytics-data-sheet_2021.pdf 
