@@ -33,7 +33,7 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | 04 | Condicionales, bucles | practicas/sesion-04-condicionales-y-bucles.ipynb |
 | 05 | Funciones y ficheros | practicas/Sesión_05_·_Mi_primer_pipeline.ipynb |
 | 06 | Pandas | practicas/sesion_06_pandas_Drina.ipynb |
-| 07 |
+| 07 | Sesión de repaso ||
 | 08 | Hasta dónde llega un solo ordenador | practicas/sesion_08_un_solo_ordenador.ipynb |
 | 09 | Radiografía de uso | practicas/m1-radiografia/README.md  | 
 | 10 | No lab ||
