@@ -35,4 +35,6 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | 06 | Pandas | practicas/sesion_06_pandas_Drina.ipynb |
 | 07 |
 | 08 | Hasta dónde llega un solo ordenador | practicas/sesion_08_un_solo_ordenador.ipynb |
+| 09 | Radiografía de uso | practicas/m1-radiografia/README.md  | 
+| 10 | No lab ||
 | 11 | MapReduce | practicas/sesion_11_mapreduce_humano.ipynb |
